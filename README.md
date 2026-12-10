@@ -379,7 +379,7 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
  
 ### 🔬 Research Interests
 
-📊 Data Analysis •  🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity •
+📊 Data Analysis •  🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
 --
 <p>
