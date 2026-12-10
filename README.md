@@ -367,6 +367,10 @@ python hand-tracking.py
 
 Institute of Management Sciences, Peshawar, Pakistan
 
+Interested in Artificial Intelligence, Machine Learning, Python Development, Research, and practical technology solutions.
+
+
+--
 <p>
   <a href="https://github.com/shahidazam2020-oss">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?logo=github" alt="GitHub">
