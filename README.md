@@ -379,6 +379,8 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
  
 ### 🔬 Research Interests
 
+📊 Data Analysis •
+
 --
 <p>
   <a href="https://github.com/shahidazam2020-oss">
