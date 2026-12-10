@@ -370,7 +370,7 @@ Institute of Management Sciences, Peshawar, Pakistan
 Interested in Artificial Intelligence, Machine Learning, Python Development, Research, and practical technology solutions.
 
 - 🎓 **Degree / Field:**  MS in Computer Science (Specialization in Artificial Intelligence)
-
+- 🏆 **Achievements:**
 --
 <p>
   <a href="https://github.com/shahidazam2020-oss">
