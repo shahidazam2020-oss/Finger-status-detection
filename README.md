@@ -369,7 +369,7 @@ Institute of Management Sciences, Peshawar, Pakistan
 
 Interested in Artificial Intelligence, Machine Learning, Python Development, Research, and practical technology solutions.
 
-- 🎓 **Degree / Field:**
+- 🎓 **Degree / Field:**  MS in Computer Science (Specialization in Artificial Intelligence)
 
 --
 <p>
