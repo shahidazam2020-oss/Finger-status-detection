@@ -381,6 +381,9 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 
 📊 Data Analysis •  🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
+`Artificial Intelligence`
+
+
 --
 <p>
   <a href="https://github.com/shahidazam2020-oss">
