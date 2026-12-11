@@ -381,7 +381,7 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 
 📊 Data Analysis •  🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning`
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning`· `Healthcare AI`
 
 
 --
