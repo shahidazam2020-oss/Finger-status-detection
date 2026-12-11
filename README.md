@@ -405,7 +405,7 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 
 ## 📄 License
 
-This project is available for educational and learning purposes. Add a LICENSE file to the repository if you intend to distribute it under a specific open-source license.
+**This project is available for educational and learning purposes. Add a LICENSE file to the repository if you intend to distribute it under a specific open-source license.**
 
 
 ---
