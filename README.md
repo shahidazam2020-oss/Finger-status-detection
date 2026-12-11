@@ -383,7 +383,6 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 
 `Artificial Intelligence` · `Machine Learning` · `Deep Learning`· `Healthcare AI`· `Predictive Modeling`· `Explainable AI` · `Natural Language Processing`· `Large Language Models`
 
-
 --
 <p>
   <a href="https://github.com/shahidazam2020-oss">
